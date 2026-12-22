@@ -1,0 +1,6 @@
+{
+  "name": "Kawsar Sordar — Amazon VA Portfolio",
+  "description": "Responsive Amazon Virtual Assistant portfolio for Kawsar Sordar, owner of PURE PERSON, built in the Replicate-inspired Brand Support layout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
